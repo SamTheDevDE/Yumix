@@ -1,0 +1,13 @@
+node_modules/
+package-lock.json
+*.sql
+bun.lock
+migration_lock.toml
+.vscode/
+.turbo/
+prisma/migrations/
+
+# Remove sensitive
+.env
+config.ts
+/src/generated/prisma
